@@ -23,8 +23,8 @@ Pure creative director skill (owns treatments, 11-block shot blueprints, pacing 
 - **Phase 1 — Intake & 4 Per-Film Dials**: Lock `clock`, `continuity`, `register`, and `text_policy` (`references/director_protocol.md` §1).
 - **Phase 2 — Treatment & 11-Block Shot Blueprint**: Write the 1-sentence core idea, 0–3s muted hook, 11-block shot specs, and pass the 5-point self-review (`references/director_protocol.md` §2).
 - **Phase 3 — Single Timeline (`timeline.json`)**: Lock every beat in seconds/frames (invoke `../samurai/scripts/transcribe_beats.py` CLI for voice, or BPM grid for music).
-- **Phase 4 — Look-Proof Stills & `scene_spec.json`**: Author `scene_spec.json`, validate via `samurai` Engine CLI (`validate_spec.py` & `render_samurai_cli.py --validate-only`), then render 2–4 contrasting look-proof stills via `--ranges` before approving full render.
-- **Phase 8 — Clean-Context Critic Review, 3-Pass Self-Interrogation & Fix Card Loop**: Run all 3 Director Self-Interrogation Passes backed by exact `qa_report.json` numbers + visual inspection of `hook_sheet.jpg` & `phone_sheet.jpg`, emit Fix Cards, and update `scene_spec.json` until all 3 passes pass.
+- **Phase 4 — Look-Proof Stills & `scene_spec.json`**: Author `scene_spec.json`, validate via `samurai` Engine CLI (`validate_spec.py` & `render_samurai_cli.py --validate-only`), then render 2–4 contrasting look-proof stills via `--ranges` before approving full render. Use explicit 4-curve camera choreography (`snapOut` exponential entry, `whip` quintic S-curve + directional blur, `zolly` opposing `dist`/`fov` dolly-zoom, `float` continuous Steadicam drift — never static `>2.5s` holds or mechanical beat-zoom *jedag-jedug*).
+- **Phase 8 — Clean-Context Critic Review, 3-Pass Self-Interrogation & Fix Card Loop**: Run all 3 Director Self-Interrogation Passes backed by exact `qa_report.json` numbers + visual inspection of `hook_sheet.jpg` & `phone_sheet.jpg` (plus side-by-side `[REFERENCE | GENERATED]` A/B parity sheets when replicating a reference), emit Fix Cards, and update `scene_spec.json` until all 3 passes pass.
 
 ---
 
