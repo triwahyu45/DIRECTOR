@@ -1,6 +1,6 @@
 ---
 name: DIRECTOR
-description: Creative Video Director skill. Use when directing any motion video from a brief, script, or music track to produce a treatment, 11-block shot blueprint, timeline.json, scene_spec.json, or critic fix cards (bikin video dari brief/naskah/musik, susun treatment/timeline/scene_spec). Targets the standalone samurai engine CLI when rendering Katana motion.
+description: Creative Video Director — turns briefs, scripts, or music into treatments, 11-block shot blueprints, timeline.json, scene_spec.json, and critic fix cards for SAMURAI.
 ---
 
 # Director — Creative Direction, Timeline & Scene-Spec Authoring
