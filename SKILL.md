@@ -1,6 +1,8 @@
 ---
-name: DIRECTOR
-description: Creative Video Director — turns briefs, scripts, or music into treatments, 11-block shot blueprints, timeline.json, scene_spec.json, and critic fix cards for SAMURAI.
+name: director
+description: Creative Video Director turning briefs, scripts, or music into treatments, 11-block shot blueprints, timeline.json, scene_spec.json, and critic fix cards. Use when planning, directing, storyboarding, or critiquing a video production. Do NOT use when directly rendering MP4 from scene_spec.json (use samurai) or writing standalone social copy (use scribe).
+license: MIT
+compatibility: Cross-platform (Markdown/JSON planning; pairs with samurai, studio, sonic)
 ---
 
 # Director — Creative Direction, Timeline & Scene-Spec Authoring
