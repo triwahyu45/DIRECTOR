@@ -1,0 +1,46 @@
+{
+  "skill_name": "director",
+  "version": "1.0",
+  "evals": [
+    {
+      "id": 1,
+      "type": "positive",
+      "prompt": "Ubah brief produk dan skrip voiceover ini menjadi creative treatment, 11-block shot blueprint, timeline.json, dan scene_spec.json yang valid skema untuk dirender nanti.",
+      "expected_trigger": "director"
+    },
+    {
+      "id": 2,
+      "type": "positive",
+      "prompt": "Lakukan 3-pass Critic QA terhadap hasil render video ini dan susun critic fix_card.json (tanpa menulis kode renderer JS/Canvas) untuk memperbaiki pacing dan transisi.",
+      "expected_trigger": "director"
+    },
+    {
+      "id": 3,
+      "type": "positive",
+      "prompt": "Susun arahan kreatif, storyboard shot-by-shot, dan pacing dials dari lagu ini ke format timeline.json + scene_spec.json untuk target Katana engine.",
+      "expected_trigger": "director"
+    },
+    {
+      "id": 4,
+      "type": "negative",
+      "prompt": "Validasi file scene_spec.json yang sudah selesai ini dan langsung render jadi MP4 lengkap dengan qa_report.json memakai Katana engine.",
+      "expected_alternatives": [
+        "samurai"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "negative",
+      "prompt": "Tulis ulang caption Reels dan landing page copy ini supaya lebih humanis pakai Voice DNA, Dumbify, dan Anti-AI Humanizer.",
+      "expected_alternatives": [
+        "scribe"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "task",
+      "prompt": "Sebutkan 3 aturan keras DIRECTOR terkait pemisahan kode renderer, kontrak skema, dan cara memanggil engine SAMURAI.",
+      "expected_output": "Melarang menulis kode renderer (JS/Canvas2D/Three.js/GLSL) atau menyentuh samurai/engine/, hanya menulis JSON (timeline.json, scene_spec.json, fix_card.json) sesuai skema read-only milik samurai, dan memanggil samurai secara eksklusif via CLI (validate_spec.py, render_samurai_cli.py, qa_video.py)."
+    }
+  ]
+}
