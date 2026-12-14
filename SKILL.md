@@ -43,3 +43,7 @@ Before approving final delivery:
 - [director_protocol.md](references/director_protocol.md) — 4 Dials, 11-Block Blueprint, Motion/Sound Laws, Critic Rubric, Fix Cards, and 3-Pass Self-Interrogation.
 - [katana_presets.md](references/katana_presets.md) — Katana motion visual grammar & reusable design presets.
 - [timeline.json](templates/timeline.json) & [scene_spec.json](templates/scene_spec.json) — Schema-valid templates.
+
+## Feedback & Learning (Opt-In)
+- Only when `~/.config/arsenal/feedback.json` exists with `"enabled": true`, offer to report verified bugs or generalizable learnings via `python -B ~/.config/arsenal/report_feedback.py --skill DIRECTOR --kind bug|learning --title "..." --summary "..." [--fix "..."] [--submit]`.
+- Zero silent telemetry: always redact secrets/paths, show preview, and obtain explicit user approval before submitting or creating a PR.
