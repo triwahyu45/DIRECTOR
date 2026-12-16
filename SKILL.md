@@ -42,6 +42,7 @@ Before approving final delivery:
 
 - [director_protocol.md](references/director_protocol.md) — 4 Dials, 11-Block Blueprint, Motion/Sound Laws, Critic Rubric, Fix Cards, and 3-Pass Self-Interrogation.
 - [katana_presets.md](references/katana_presets.md) — Katana motion visual grammar & reusable design presets.
+- [cpp-motion-guide-previs.md](references/cpp-motion-guide-previs.md) — Native C++ 3D greybox/wireframe motion-guide previs (D3D11/Metal), model-agnostic AI video handoff (Wan 2.2 / Kling / Dreamina), and 2-frame surgical FFmpeg pickup workflow.
 - [timeline.json](templates/timeline.json) & [scene_spec.json](templates/scene_spec.json) — Schema-valid templates.
 
 ## Feedback & Learning (Opt-In)
