@@ -1,6 +1,6 @@
 # DIRECTOR — Creative Video Director & Timeline Authoring
 
-![DIRECTOR Showcase](https://raw.githubusercontent.com/triwahyu45/ARSENAL/main/assets/showcase/showcase_director.jpg)
+![DIRECTOR preview](social-preview.jpg)
 
 AI Agent Skill for **Antigravity**, **Claude Code**, and **OpenAI Codex**. Transforms a brief, voiceover script, or music track into a creative treatment, 11-block shot blueprint, `timeline.json`, schema-valid `scene_spec.json`, and critic fix cards.
 
