@@ -1,0 +1,10 @@
+{
+  "fps": 24,
+  "duration_s": 10,
+  "shots": [
+    {"id": "opening", "start_s": 0, "end_s": 2, "frames": 48, "camera_move": "push in", "hook": "Show the surprising result first."},
+    {"id": "setup", "start_s": 2, "end_s": 5, "frames": 72, "camera_move": "track right"},
+    {"id": "detail", "start_s": 5, "end_s": 7.5, "frames": 60, "camera_move": "static"},
+    {"id": "payoff", "start_s": 7.5, "end_s": 10, "frames": 60, "camera_move": "pull back"}
+  ]
+}
