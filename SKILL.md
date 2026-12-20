@@ -49,6 +49,7 @@ Before approving final delivery:
 - [director_protocol.md](references/director_protocol.md) — 4 Dials, 11-Block Blueprint, Motion/Sound Laws, Critic Rubric, Fix Cards, and 3-Pass Self-Interrogation.
 - [katana_presets.md](references/katana_presets.md) — Katana motion visual grammar & reusable design presets.
 - [cpp-motion-guide-previs.md](references/cpp-motion-guide-previs.md) — Native C++ 3D greybox/wireframe motion-guide previs (D3D11/Metal), model-agnostic AI video handoff (Wan 2.2 / Kling / Dreamina), and 2-frame surgical FFmpeg pickup workflow.
+- [open-brief-workprint-loop.md](references/open-brief-workprint-loop.md) — Proof-first 5-step open-brief short film loop (workprint on same clock, look-name-change QA, headless NVIDIA EGL fix, AAC overshoot & shutter checks).
 - [timeline.json](templates/timeline.json) & [scene_spec.json](templates/scene_spec.json) — Schema-valid templates.
 - Validate a timeline offline with [validate_shotlist.py](scripts/validate_shotlist.py): `python -B scripts/validate_shotlist.py examples/sample_timeline.json --strict --json`.
 
