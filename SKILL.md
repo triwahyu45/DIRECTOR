@@ -22,6 +22,12 @@ Pure creative director skill (owns treatments, 11-block shot blueprints, pacing 
 
 ## Owned Pipeline Phases
 
+### Product films and kinetic reveals
+
+For a launch, UI update or editorial clip, storyboard the first two seconds as a visible cause and consequence. Pick a detail that belongs to the subject. For example, let a waveform peak become the cut point on a multitrack timeline. Sketch the last readable source frame, the midpoint and the first readable destination. Keep one anchor identifiable while changing scale or material around it. If swapping in an unrelated product leaves the entire opening intact, redesign the action.
+
+Contrast a small precise movement with a frame-wide change and a quiet hold. Let the viewer finish reading the result before the next accent. Test two connected shots at delivery aspect ratio, muted and at phone size. Ask what changed and where the eye landed. Remove decorative motion that competes with the answer. For implementation see STUDIO's `references/motion-handoffs.md`. Adapted from [Cinetic Studio](https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic-studio).
+
 - **Phase 1 — Intake & 4 Per-Film Dials**: Lock `clock`, `continuity`, `register`, and `text_policy` (`references/director_protocol.md` §1).
 - **Phase 2 — Treatment & 11-Block Shot Blueprint**: Write the 1-sentence core idea, 0–3s muted hook, 11-block shot specs, and pass the 5-point self-review (`references/director_protocol.md` §2).
 - **Phase 3 — Single Timeline (`timeline.json`)**: Lock every beat in seconds/frames (invoke `../samurai/scripts/transcribe_beats.py` CLI for voice, or BPM grid for music).
@@ -45,6 +51,15 @@ Before approving final delivery:
 - [cpp-motion-guide-previs.md](references/cpp-motion-guide-previs.md) — Native C++ 3D greybox/wireframe motion-guide previs (D3D11/Metal), model-agnostic AI video handoff (Wan 2.2 / Kling / Dreamina), and 2-frame surgical FFmpeg pickup workflow.
 - [timeline.json](templates/timeline.json) & [scene_spec.json](templates/scene_spec.json) — Schema-valid templates.
 
-## Feedback & Learning (Opt-In)
-- **One-Time Consent (`~/.config/arsenal/feedback.json`):** Default is OFF. On the first bug/gap or verified learning when this file does not exist yet, ask the user **once** (`[y/N]`) and save `{"enabled": true|false, "repo": "triwahyu45/ARSENAL"}` so standalone installs never nag twice.
-- **When `"enabled": true` & User Approves Preview:** Redact all secrets, tokens, emails, private IPs, and user paths first (zero silent telemetry). Run `python -B ~/.config/arsenal/report_feedback.py --skill DIRECTOR --kind bug|learning --title "..." --summary "..." [--fix "..."] [--submit]` if present; otherwise (standalone) run `gh issue create --repo triwahyu45/ARSENAL --label "feedback,bug|learning" --title "[DIRECTOR] ..." --body "..."` or output a 1-click pre-filled `https://github.com/triwahyu45/ARSENAL/issues/new?...` URL.
+## Weekly Update Check (Read-Only)
+
+At most once every 7 days, if `~/.config/arsenal/check_updates.py` exists, run `python -B ~/.config/arsenal/check_updates.py --quiet`. It compares local commit SHAs against public `triwahyu45/ARSENAL/skills.lock` over HTTPS with zero telemetry, zero user/device identifiers, and never auto-overwrites files. When an update exists, notify the user with the manual update command (`git pull --ff-only` or re-run the installer); stay silent otherwise. Disable anytime with `--disable`.
+
+## Optional Skill Feedback (One-Time Consent)
+
+The ARSENAL installer asks once (default **off**). Standalone setup may offer the same choice once during installation. During tasks, missing or outdated `~/.config/arsenal/feedback.json` means off. Never interrupt work for feedback or queue reports without opt-in. Consent applies across ARSENAL skills and can be revoked with `python -B ~/.config/arsenal/report_feedback.py --consent off`.
+
+When the user explicitly reports a problem, correction, or improvement to this skill, an opted-in agent may submit only the skill name, category, concise generalized summary, and optional verified fix. Never copy raw prompts, transcripts, files, user/account identifiers, credentials, or passive usage data. Do not ask again for each report after consent.
+
+Use `python -B ~/.config/arsenal/report_feedback.py --skill SKILL --kind correction|bug|feature|learning --title "short title" --summary "sanitized summary" [--fix "verified fix"] --submit`. The helper verifies an owner-only private inbox; if it is unavailable, it keeps the redacted report in the local outbox. Never submit to a public repo, issue, discussion, or URL. If the helper is missing, do not create a public fallback.
+
