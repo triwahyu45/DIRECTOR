@@ -42,3 +42,7 @@ git clone https://github.com/triwahyu45/DIRECTOR.git ~/.claude/skills/DIRECTOR
 ## When to Trigger / Search Keywords
 
 `director`, `treatment`, `storyboard`, `timeline.json`, `scene_spec.json`, `video brief`, `shot blueprint`, `bikin video dari brief/naskah`
+
+## Optional support
+
+ARSENAL skills are free and open source under the MIT License. If you'd like to support maintenance, use [Trakteer](https://trakteer.id/triwahyu45) or [Saweria](https://saweria.co/triwahyu45).
