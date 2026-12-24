@@ -1,0 +1,362 @@
+{
+  "jerome-variety": {
+    "measured_sources": ["jerome_1", "jerome_2"],
+    "direction": "Variety-comedy vlog anchor: punch-in reactions, handheld reframes, meme keywords, and loud/quiet contrast. Cut on impulse (10.4-16.8 cuts/min in measured samples) with short shot bursts around a 1.5s median. Keep a 3-5s visual reset even inside long static moments, and hold 250-450ms of intentional dead air before a punchline with music hard-cut or dropped to zero.",
+    "cuts_per_min": 13.6,
+    "cuts_per_min_measured_range": [10.39, 16.8],
+    "median_shot_sec": 1.52,
+    "median_shot_measured_range": [1.02, 2.02],
+    "shot_duration_sec": [0.6, 2.5],
+    "measured": {
+      "p25_shot_sec": [0.58, 0.98],
+      "p75_shot_sec": [2.52, 7.36],
+      "max_static_sec": [26.53, 29.47],
+      "integrated_lufs": -18.0,
+      "lra_lu": [11.7, 13.8],
+      "onset_per_min": [171.87, 188.78],
+      "silence_ratio": [0.0067, 0.0071],
+      "rms_dynamic_span_db": [23.97, 26.87]
+    },
+    "lra_lu": 12.75,
+    "onsets_per_min": 180.3,
+    "visual_reset_sec": [3, 5],
+    "visual_reset_rule": "Crop punch-in, reaction insert, zoom snap, or bold caption swap every 3-5s; long locked two-shots still get a caption or reframe.",
+    "j_cut_ms": [150, 400],
+    "l_cut_ms": [200, 500],
+    "comedy_dead_air_ms": [250, 450],
+    "motion_graphic_density": {
+      "level": "high",
+      "per_min": 14,
+      "notes": "Comedy keyword cards, arrows, circles, stamps, zooms, and reaction overlays clustered around the joke; drop graphics during dead-air setup."
+    },
+    "typography_tone": "Variety telop: heavy white/black bold sans with thick stroke or drop shadow, yellow highlight boxes, oversized meme keywords, slight tilt or bounce.",
+    "sfx_profile": {
+      "category_mix": ["pop", "comedy", "whoosh", "ui"],
+      "primary_patches": ["pop_bubble", "boing_comedy", "whoosh_fast", "record_scratch", "wrong_buzz"],
+      "density_per_min": 12,
+      "notes": "Punchline boing/record scratch, pop on text reveal, short whoosh on zoom; hard-cut music for dead-air pauses."
+    },
+    "loudness_character": "Measured -18.0 LUFS with wide LRA 11.7-13.8 LU (shouts vs quiet dead-air), 180 onsets/min, about 0.7% silence. Keep dynamics alive: do not squash comedy peaks to match the quiet setup.",
+    "layer_priority": ["talking_head", "overlay_telop", "full_motion_graphic", "broll"]
+  },
+  "ryan-story-hud": {
+    "measured_sources": ["ryan_trahan"],
+    "direction": "Docu-challenge story HUD: every beat advances a visible game state (money, distance, chapter, objective). Cut fast (21.6 cuts/min, median 2.5s, no measured static shot beyond 5.9s) and keep a persistent HUD that updates on each action. Zero measured silence: narration and sound design stay continuous.",
+    "cuts_per_min": 21.59,
+    "cuts_per_min_measured_range": [21.59, 21.59],
+    "median_shot_sec": 2.54,
+    "median_shot_measured_range": [2.54, 2.54],
+    "shot_duration_sec": [1.2, 3.9],
+    "measured": {
+      "p25_shot_sec": [1.18, 1.18],
+      "p75_shot_sec": [3.83, 3.83],
+      "max_static_sec": [5.87, 5.87],
+      "integrated_lufs": -14.3,
+      "lra_lu": [8.2, 8.2],
+      "onset_per_min": [260.72, 260.72],
+      "silence_ratio": [0, 0],
+      "rms_dynamic_span_db": [20.06, 20.06]
+    },
+    "lra_lu": 8.2,
+    "onsets_per_min": 260.7,
+    "visual_reset_sec": [3, 5],
+    "visual_reset_rule": "HUD number tick, progress-bar fill, map pin move, or objective card update every 3-5s; no static passage longer than ~6s.",
+    "j_cut_ms": [120, 300],
+    "l_cut_ms": [150, 350],
+    "comedy_dead_air_ms": [0, 0],
+    "motion_graphic_density": {
+      "level": "very_high",
+      "per_min": 20,
+      "notes": "Persistent HUD bar plus frequent money/time/distance counters, map route progress, and chapter stamps; each graphic resolves a state change."
+    },
+    "typography_tone": "Story HUD: condensed bold sans and tabular-nums digits, white/yellow on dark translucent plates, small uppercase labels with large numeric values.",
+    "sfx_profile": {
+      "category_mix": ["ui", "impact", "whoosh", "riser"],
+      "primary_patches": ["ui_click", "bass_hit", "whoosh_fast", "riser_tension", "chime_success"],
+      "density_per_min": 18,
+      "notes": "Click on HUD increment, bass hit on milestone, riser into reset, chime on goal reached; crisp and frequent."
+    },
+    "loudness_character": "Measured -14.3 LUFS, LRA 8.2 LU, 260.7 onsets/min, 0% silence, -12.2 dBFS RMS p95. Dense, loud, continuous forward drive.",
+    "layer_priority": ["talking_head", "overlay_hud", "full_motion_graphic", "broll"]
+  },
+  "ria-cozy-doodle": {
+    "measured_sources": ["ria_sw"],
+    "direction": "Cozy observational vlog: warm long shots (median 4.28s, 10.4 cuts/min) with a calm low onset rate (118/min) and relaxed pacing. Add hand-drawn 12fps doodle overlays, labels, and small props over live shots; let ambient quiet sit, then allow expressive reaction peaks. Measured LRA 19.3 LU is the widest in the corpus, so preserve that quiet-to-loud warmth.",
+    "cuts_per_min": 10.39,
+    "cuts_per_min_measured_range": [10.39, 10.39],
+    "median_shot_sec": 4.28,
+    "median_shot_measured_range": [4.28, 4.28],
+    "shot_duration_sec": [2.8, 6.0],
+    "measured": {
+      "p25_shot_sec": [2.86, 2.86],
+      "p75_shot_sec": [5.59, 5.59],
+      "max_static_sec": [14.6, 14.6],
+      "integrated_lufs": -15.9,
+      "lra_lu": [19.3, 19.3],
+      "onset_per_min": [118.3, 118.3],
+      "silence_ratio": [0, 0],
+      "rms_dynamic_span_db": [26.65, 26.65]
+    },
+    "lra_lu": 19.3,
+    "onsets_per_min": 118.3,
+    "visual_reset_sec": [3, 5],
+    "visual_reset_rule": "Doodle boil, hand-lettered label pop, circling arrow, or small sticker every 3-5s; long shots stay alive through 12fps stepped line boil.",
+    "j_cut_ms": [200, 450],
+    "l_cut_ms": [250, 600],
+    "comedy_dead_air_ms": [0, 0],
+    "motion_graphic_density": {
+      "level": "medium_low",
+      "per_min": 9,
+      "notes": "One hand-drawn accent at a time: speech bubble, ingredient label, arrow, star, or doodle frame; animate on 12fps stepped timing."
+    },
+    "typography_tone": "Cozy hand-lettered: rounded marker/brush sans, warm cream paper, terracotta accent, gentle rotation, thick friendly strokes.",
+    "sfx_profile": {
+      "category_mix": ["foley", "paper", "pop", "whoosh"],
+      "primary_patches": ["scribble_pencil", "paper_flip", "pop_bubble", "whoosh_soft"],
+      "density_per_min": 7,
+      "notes": "Pencil scribble under doodle draw-on, soft paper flip on sticker reveal, gentle pop; avoid harsh buzzers."
+    },
+    "loudness_character": "Measured -15.9 LUFS, LRA 19.3 LU (widest: ambient quiet vs reaction peaks), only 118.3 onsets/min, 0% silence but gentle attack. Keep warm dynamics and avoid heavy compression.",
+    "layer_priority": ["talking_head", "overlay_doodle", "broll", "full_motion_graphic"]
+  },
+  "ali-minimalist": {
+    "measured_sources": ["ali_abdaal"],
+    "direction": "Minimalist talking-head advisor: very long shots (median 13.68s, 2.4 cuts/min, measured static up to 43.8s) carried by clear speech and sparse, calm visuals. Apply a 3-5s micro-reset (clean pill caption swap, subtle push-in, one-line note card) instead of hard cuts. Spoken cadence is fast (288.8 onsets/min) while measured LRA is tight at 3.2 LU, so keep audio steady and let ideas breathe visually.",
+    "cuts_per_min": 2.4,
+    "cuts_per_min_measured_range": [2.4, 2.4],
+    "median_shot_sec": 13.68,
+    "median_shot_measured_range": [13.68, 13.68],
+    "shot_duration_sec": [7.5, 22.0],
+    "measured": {
+      "p25_shot_sec": [7.46, 7.46],
+      "p75_shot_sec": [24.98, 24.98],
+      "max_static_sec": [43.84, 43.84],
+      "integrated_lufs": -15.6,
+      "lra_lu": [3.2, 3.2],
+      "onset_per_min": [288.8, 288.8],
+      "silence_ratio": [0.0046, 0.0046],
+      "rms_dynamic_span_db": [28.03, 28.03]
+    },
+    "lra_lu": 3.2,
+    "onsets_per_min": 288.8,
+    "visual_reset_sec": [3, 5],
+    "visual_reset_rule": "Clean pill caption refresh, single-line note card slide, or 2-4% slow push every 3-5s; never add busy overlays just to fill the frame.",
+    "j_cut_ms": [250, 500],
+    "l_cut_ms": [300, 650],
+    "comedy_dead_air_ms": [0, 0],
+    "motion_graphic_density": {
+      "level": "low",
+      "per_min": 3,
+      "notes": "One calm idea card at a time, clean pill captions, ample negative space, no decorative loops."
+    },
+    "typography_tone": "Minimalist clean sans + pill: white or near-black geometric sans, rounded pill backing, one highlight word, generous padding and tracking.",
+    "sfx_profile": {
+      "category_mix": ["ui", "whoosh"],
+      "primary_patches": ["ui_click", "whoosh_soft"],
+      "density_per_min": 2,
+      "notes": "Sparse soft click on card arrival, quiet whoosh on section change; no comedy stings or buzzer."
+    },
+    "loudness_character": "Measured -15.6 LUFS, tight LRA 3.2 LU, fast articulate speech at 288.8 onsets/min, only 0.46% silence. Smooth, controlled, speech-first mix.",
+    "layer_priority": ["talking_head", "overlay_caption_pill", "full_motion_graphic", "broll"]
+  },
+  "agung-cinematic": {
+    "measured_sources": ["agung_hapsah"],
+    "direction": "Cinematic travel vlog: widescreen establishing shots, slow push-ins, and atmospheric breathing room. Measured 13.6 cuts/min with 2.76s median, but notable measured silence 6.64% (4.98s in 75s) and low true peak (-3.3 dBTP) with LRA 5.7 LU. Keep sparse, deliberate sound design, use L-cuts up to 800ms for emotional/cinematic holds, and let scenery breathe before the next title.",
+    "cuts_per_min": 13.6,
+    "cuts_per_min_measured_range": [13.6, 13.6],
+    "median_shot_sec": 2.76,
+    "median_shot_measured_range": [2.76, 2.76],
+    "shot_duration_sec": [1.8, 4.4],
+    "measured": {
+      "p25_shot_sec": [1.64, 1.64],
+      "p75_shot_sec": [4.01, 4.01],
+      "max_static_sec": [27.16, 27.16],
+      "integrated_lufs": -17.2,
+      "lra_lu": [5.7, 5.7],
+      "onset_per_min": [227.9, 227.9],
+      "silence_ratio": [0.0664, 0.0664],
+      "rms_dynamic_span_db": [33.87, 33.87]
+    },
+    "lra_lu": 5.7,
+    "onsets_per_min": 227.9,
+    "visual_reset_sec": [3, 5],
+    "visual_reset_rule": "Slow push-in, rack-focus feel, foreground reveal, or minimal wide-tracked title card every 3-5s; long scenic shots can hold through a gentle reframe.",
+    "j_cut_ms": [180, 420],
+    "l_cut_ms": [350, 800],
+    "comedy_dead_air_ms": [0, 0],
+    "motion_graphic_density": {
+      "level": "low_medium",
+      "per_min": 6,
+      "notes": "Minimal location titles, thin lower-thirds, sparse letterbox or chapter markers; graphics never cover scenery for long."
+    },
+    "typography_tone": "Cinematic minimal: wide-tracked uppercase sans or refined serif, white/ivory, thin rules, subtle fade, lower-third placement.",
+    "sfx_profile": {
+      "category_mix": ["impact", "riser", "whoosh"],
+      "primary_patches": ["bass_hit", "whoosh_soft", "riser_tension"],
+      "density_per_min": 5,
+      "notes": "Low sub impact on scenic reveal, soft extended whoosh on transition, riser into chapter; leave real ambience/silence intact."
+    },
+    "loudness_character": "Measured -17.2 LUFS, LRA 5.7 LU, 227.9 onsets/min, 6.64% silence, true peak -3.3 dBTP. Dynamic, spacious, never wall-to-wall.",
+    "layer_priority": ["broll", "talking_head", "overlay_title", "full_motion_graphic"]
+  },
+  "leo-travel-card": {
+    "measured_sources": ["leonardo_edwin"],
+    "direction": "Destination travel-card vlog: scenic establishing shots at a relaxed 4.8 cuts/min and 6.93s median shot, punctuated by map-route drawings, location pins, and postcard-style info cards. Measured LRA 9.4 LU and 199.9 onsets/min: friendly, upbeat narration with clear louder card reveals and softer scenic beds.",
+    "cuts_per_min": 4.8,
+    "cuts_per_min_measured_range": [4.8, 4.8],
+    "median_shot_sec": 6.93,
+    "median_shot_measured_range": [6.93, 6.93],
+    "shot_duration_sec": [3.1, 11.0],
+    "measured": {
+      "p25_shot_sec": [3.07, 3.07],
+      "p75_shot_sec": [19.32, 19.32],
+      "max_static_sec": [22.23, 22.23],
+      "integrated_lufs": -15.3,
+      "lra_lu": [9.4, 9.4],
+      "onset_per_min": [199.9, 199.9],
+      "silence_ratio": [0, 0],
+      "rms_dynamic_span_db": [22.23, 22.23]
+    },
+    "lra_lu": 9.4,
+    "onsets_per_min": 199.9,
+    "visual_reset_sec": [3, 5],
+    "visual_reset_rule": "Animated map pin, curved route draw-on, destination card flip, or icon badge pop every 3-5s; even a long scenic shot gets a location label or map inset.",
+    "j_cut_ms": [200, 450],
+    "l_cut_ms": [300, 600],
+    "comedy_dead_air_ms": [0, 0],
+    "motion_graphic_density": {
+      "level": "medium",
+      "per_min": 10,
+      "notes": "Travel cards with icon badge and 2-3 key-value rows, map route pin, curved arrow, coordinates; readable within 2.5-4s."
+    },
+    "typography_tone": "Travel card: rounded friendly sans title with mono coordinates/meta, warm paper card, colored icon badge, soft shadow, clean hierarchy.",
+    "sfx_profile": {
+      "category_mix": ["paper", "ui", "pop", "whoosh"],
+      "primary_patches": ["paper_flip", "ui_click", "whoosh_soft", "pop_bubble"],
+      "density_per_min": 9,
+      "notes": "Paper flip on card entry, click on map pin drop, soft whoosh on transition; light and upbeat."
+    },
+    "loudness_character": "Measured -15.3 LUFS, LRA 9.4 LU, 199.9 onsets/min, 0% silence. Friendly dynamics with lively card accents over smoother beds.",
+    "layer_priority": ["broll", "overlay_card", "talking_head", "full_motion_graphic"]
+  },
+  "johnny-editorial": {
+    "measured_sources": ["johnny_harris"],
+    "direction": "Editorial map explainer: fast diagram-led shots (16.0 cuts/min, median 1.71s) with tactile paper maps, annotation arrows, and concise serif headlines plus mono metadata. Measured quietest integrated loudness at -18.8 LUFS with LRA 6.7 LU and 197.4 onsets/min; keep narration forward, sound design crisp and low-level, and let maps carry the explanation.",
+    "cuts_per_min": 15.99,
+    "cuts_per_min_measured_range": [15.99, 15.99],
+    "median_shot_sec": 1.71,
+    "median_shot_measured_range": [1.71, 1.71],
+    "shot_duration_sec": [1.1, 3.2],
+    "measured": {
+      "p25_shot_sec": [1.04, 1.04],
+      "p75_shot_sec": [4.42, 4.42],
+      "max_static_sec": [12.39, 12.39],
+      "integrated_lufs": -18.8,
+      "lra_lu": [6.7, 6.7],
+      "onset_per_min": [197.4, 197.4],
+      "silence_ratio": [0.0121, 0.0121],
+      "rms_dynamic_span_db": [26.93, 26.93]
+    },
+    "lra_lu": 6.7,
+    "onsets_per_min": 197.4,
+    "visual_reset_sec": [3, 5],
+    "visual_reset_rule": "Map zoom, annotation arrow draw-on, label stamp, or paper layer swap every 3-5s; keep diagrams legible before moving.",
+    "j_cut_ms": [150, 350],
+    "l_cut_ms": [220, 450],
+    "comedy_dead_air_ms": [0, 0],
+    "motion_graphic_density": {
+      "level": "medium_high",
+      "per_min": 15,
+      "notes": "Map routes, curved arrows, pin drops, bordered callouts, and short label cards; each explains one spatial relation."
+    },
+    "typography_tone": "Editorial: serif display title paired with small monospace caps for coordinates, dates, and labels; paper/ink palette and thin rules.",
+    "sfx_profile": {
+      "category_mix": ["paper", "ui", "whoosh", "foley"],
+      "primary_patches": ["paper_flip", "ui_click", "whoosh_fast", "scribble_pencil"],
+      "density_per_min": 11,
+      "notes": "Crisp paper flip on layer reveal, click on annotation, pencil scribble on map draw; tactile but never louder than narration."
+    },
+    "loudness_character": "Measured -18.8 LUFS (quietest sample), LRA 6.7 LU, 197.4 onsets/min, 1.21% silence. Speech-forward, intimate, restrained peaks.",
+    "layer_priority": ["full_motion_graphic", "talking_head", "overlay_label", "broll"]
+  },
+  "collage-essay": {
+    "measured_sources": ["nathaniel_drew", "answer_in_progress"],
+    "direction": "Collage video essay: dense mixed-media rhythm averaging 19.2 cuts/min and 1.72s median shot across two measured essays, with torn-paper reveals, tape, archival cutouts, and typed notes. Measured loudness averages -16.1 LUFS with a tight LRA 4.25 LU and 225 onsets/min. Snap between paper layers on narration beats and keep the audio bed consistent so the collage feels composed, not chaotic.",
+    "cuts_per_min": 19.17,
+    "cuts_per_min_measured_range": [12.8, 25.54],
+    "median_shot_sec": 1.72,
+    "median_shot_measured_range": [1.68, 1.75],
+    "shot_duration_sec": [1.0, 2.8],
+    "measured": {
+      "p25_shot_sec": [0.88, 1.2],
+      "p75_shot_sec": [2.04, 6.92],
+      "max_static_sec": [17.32, 18.02],
+      "integrated_lufs": [-17.4, -14.8],
+      "lra_lu": [3.7, 4.8],
+      "onset_per_min": [216.0, 233.9],
+      "silence_ratio": [0.0, 0.0078],
+      "rms_dynamic_span_db": [23.1, 23.15]
+    },
+    "lra_lu": 4.25,
+    "onsets_per_min": 224.95,
+    "visual_reset_sec": [3, 5],
+    "visual_reset_rule": "Torn-paper layer swap, cutout slide, tape strip stick, or caption strip every 3-5s; even quick cuts get layered collage depth.",
+    "j_cut_ms": [100, 300],
+    "l_cut_ms": [180, 400],
+    "comedy_dead_air_ms": [0, 0],
+    "motion_graphic_density": {
+      "level": "high",
+      "per_min": 18,
+      "notes": "Torn-edge paper reveals, photo cutouts, tape, arrows, underlined typed notes, and numbered list stamps; 2-3 stacked layers max for legibility."
+    },
+    "typography_tone": "Collage editorial mix: cut-paper serif/sans headlines, typewriter or mono notes, highlighter strips, modest rotation and torn-edge frames.",
+    "sfx_profile": {
+      "category_mix": ["paper", "ui", "whoosh", "foley"],
+      "primary_patches": ["paper_flip", "ui_click", "whoosh_fast", "pop_bubble", "scribble_pencil"],
+      "density_per_min": 14,
+      "notes": "Paper rip/flip on reveal, quick whoosh on cut, scribble on underline, pop on stamp; percussive and dry."
+    },
+    "loudness_character": "Measured -17.4 and -14.8 LUFS (average -16.1), tight LRA 3.7-4.8 LU (average 4.25), 225 onsets/min, near-zero silence. Controlled, dense essay mix.",
+    "layer_priority": ["full_motion_graphic", "overlay_caption", "broll", "talking_head"]
+  },
+  "gawx-kinetic": {
+    "measured_sources": ["gawx_art"],
+    "direction": "Kinetic art diary: energetic art-travel storytelling with bold hand-drawn strokes, kinetic type, and rhythm-driven pacing. Measured 21.6 cuts/min, median 2.31s, tight p75 2.67s, 274.3 onsets/min, and the loudest sample at -12.0 LUFS (LRA 7.9 LU, true peak 0.8 dBTP). Cut on the beat, animate strokes and typography with the narrator, and master louder and punchier than the calmer profiles.",
+    "cuts_per_min": 21.59,
+    "cuts_per_min_measured_range": [21.59, 21.59],
+    "median_shot_sec": 2.31,
+    "median_shot_measured_range": [2.31, 2.31],
+    "shot_duration_sec": [1.5, 3.0],
+    "measured": {
+      "p25_shot_sec": [1.57, 1.57],
+      "p75_shot_sec": [2.67, 2.67],
+      "max_static_sec": [9.68, 9.68],
+      "integrated_lufs": -12.0,
+      "lra_lu": [7.9, 7.9],
+      "onset_per_min": [274.3, 274.3],
+      "silence_ratio": [0, 0],
+      "rms_dynamic_span_db": [20.05, 20.05]
+    },
+    "lra_lu": 7.9,
+    "onsets_per_min": 274.3,
+    "visual_reset_sec": [3, 5],
+    "visual_reset_rule": "Stroke-on kinetic type, brush wipe, bold stamp, or color-block push every 3-5s; drive motion in continuous strokes rather than static holds.",
+    "j_cut_ms": [80, 220],
+    "l_cut_ms": [120, 300],
+    "comedy_dead_air_ms": [0, 0],
+    "motion_graphic_density": {
+      "level": "very_high",
+      "per_min": 22,
+      "notes": "Kinetic hand-drawn type, stroke draw-ons, arrows, brush scribbles, stamp transitions, and animated highlight blocks tightly synced to narration."
+    },
+    "typography_tone": "Kinetic expressive: bold brush/hand-lettered display, thick marker strokes, high-contrast accent color, bouncing or stretch-settle motion.",
+    "sfx_profile": {
+      "category_mix": ["whoosh", "pop", "impact", "riser", "foley"],
+      "primary_patches": ["chime_success", "whoosh_fast", "pop_bubble", "bass_hit", "riser_tension"],
+      "density_per_min": 18,
+      "notes": "Fast whoosh on beat cut, pop on type pop-in, bass hit on chapter beat, riser into punchline, success chime on payoff."
+    },
+    "loudness_character": "Measured -12.0 LUFS (loudest sample), LRA 7.9 LU, 274.3 onsets/min, 0% silence, true peak 0.8 dBTP. Loud, punchy, energetic master while staying controlled.",
+    "layer_priority": ["talking_head", "overlay_kinetic_type", "full_motion_graphic", "broll"]
+  }
+}
