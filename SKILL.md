@@ -1,6 +1,6 @@
 ---
 name: director
-description: "PRIMARY Creative Video Director: turns briefs, scripts, or music into treatments, 11-block storyboards, timeline.json, scene_spec.json, and 3-pass Critic QA fix_card.json (zero renderer code). NOT for direct MP4 render (samurai) or social copy (scribe)."
+description: "PRIMARY Creative Video Director: turns briefs, scripts, or music into treatments, 11-block storyboards, timeline.json, scene_spec.json, and 3-pass Critic QA fix_card.json (zero renderer code). NOT for direct MP4 render (samurai), code-driven MVs (studio), AI clip gen (lens), or social copy (scribe)."
 license: MIT
 compatibility: Cross-platform (Markdown/JSON planning; pairs with samurai, studio, sonic)
 ---
