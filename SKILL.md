@@ -1,6 +1,6 @@
 ---
 name: director
-description: "PRIMARY Creative Video Director: turns briefs, scripts, or music into treatments, 11-block storyboards, timeline.json, scene_spec.json, and 3-pass Critic QA fix_card.json (zero renderer code). NOT for direct MP4 render (samurai), code-driven MVs (studio), AI clip gen (lens), or social copy (scribe)."
+description: "PRIMARY Creative Video Director: turns briefs, scripts, or music into treatments, 11-block storyboards, timeline.json, scene_spec.json, and 3-pass Critic QA fix_card.json (zero renderer code). Use when planning video direction, storyboards, timelines, or previs specs. NOT for direct MP4 render (samurai), code-driven MVs (studio), AI clip gen (lens), or social copy (scribe)."
 license: MIT
 compatibility: Cross-platform (Markdown/JSON planning; pairs with samurai, studio, sonic)
 ---
@@ -17,6 +17,7 @@ Pure creative director skill (owns treatments, 11-block shot blueprints, pacing 
 2. **Read-Only Contract**: Author `scene_spec.json` strictly against `../samurai/schema/scene_spec.schema.json` and fix cards against `../samurai/schema/fix_card.schema.json`. Do NOT copy or fork the schemas.
 3. **CLI-Only Engine Invocation**: Invoke `samurai` strictly via CLI (`validate_spec.py`, `render_samurai_cli.py --validate-only`, `render_samurai_cli.py --ranges`, `qa_video.py`, `transcribe_beats.py`) — NEVER copy engine code.
 4. **Renderer Selection Discipline**: Choosing `meta.renderer` (`canvas2d` vs `webgl`) is a creative decision owned by Director. Choose `webgl` ONLY when the brief genuinely requires 3D motion (true depth perspective, multi-plane parallax, camera orbit, PBR 3D geometry, or selective DOF). Otherwise choose `canvas2d`.
+5. **Distinctive Taste Over Default Realism**: Favor strong silhouette, cohesive palette, and editorial framing (e.g. matte dark canvas + crisp clip + yellow label pill + 2-line kinetic caption) over generic AI realism.
 
 ---
 
@@ -36,6 +37,18 @@ Contrast a small precise movement with a frame-wide change and a quiet hold. Let
 - **Checkpointed Renders & Honest Reporting**: For long jobs, save frame/stage state to disk so sessions can resume without restarting from zero. Always distinguish **stills checked** vs **full video verified**; never claim duration/format passed without `ffprobe` output on the exported file.
 
 ---
+
+## Top Pitfalls
+
+- **Writing renderer code:** Director emits JSON/Markdown specs only — never JS/Canvas/Three.js.
+- **Guessing VO duration:** Always measure audio with `ffprobe` + `silencedetect` before locking beats.
+- **Static >2.5s holds or mechanical beat-zoom:** Vary motion with `snapOut`/`whip`/`zolly`/`float`.
+- **Skipping look-proof stills:** Render 2–4 `--ranges` stills before committing to a full MP4.
+
+## Example Prompt → Output
+
+- *Prompt:* "Direct a 15s product launch reel from this VO script."
+- *Output:* Approved shot table + `timeline.json` (validated via `scripts/validate_shotlist.py --strict --json`) + schema-valid `scene_spec.json` ready for `SAMURAI`.
 
 ## Mandatory Self-Audit & Revise-Before-Delivery Gate
 
