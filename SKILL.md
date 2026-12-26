@@ -52,6 +52,7 @@ Before approving final delivery:
 - [cpp-motion-guide-previs.md](references/cpp-motion-guide-previs.md) — Native C++ 3D greybox/wireframe motion-guide previs (D3D11/Metal), model-agnostic AI video handoff (Wan 2.2 / Kling / Dreamina), and 2-frame surgical FFmpeg pickup workflow.
 - [open-brief-workprint-loop.md](references/open-brief-workprint-loop.md) — Proof-first 5-step open-brief short film loop (workprint on same clock, look-name-change QA, headless NVIDIA EGL fix, AAC overshoot & shutter checks).
 - [timeline.json](templates/timeline.json) & [scene_spec.json](templates/scene_spec.json) — Schema-valid templates.
+- [alpine_previs_generator.py](templates/alpine_previs_generator.py) — Standalone 100% original Python (NumPy + Pillow + FFmpeg) 3D alpine flythrough previs starter (`--stills` for look-proofs, full 5s H.264 MP4 + WebP poster; separate from `samurai/engine/`).
 - Validate a timeline offline with [validate_shotlist.py](scripts/validate_shotlist.py): `python -B scripts/validate_shotlist.py examples/sample_timeline.json --strict --json`.
 
 Optional support: [Trakteer](https://trakteer.id/triwahyu45) or [Saweria](https://saweria.co/triwahyu45).
