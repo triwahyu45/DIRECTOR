@@ -36,6 +36,10 @@ Contrast a small precise movement with a frame-wide change and a quiet hold. Let
 - **Phase 8 — Clean-Context Critic Review, 3-Pass Self-Interrogation & Fix Card Loop**: Run all 3 Director Self-Interrogation Passes backed by exact `qa_report.json` numbers + visual inspection of `hook_sheet.jpg` & `phone_sheet.jpg` (plus side-by-side `[REFERENCE | GENERATED]` A/B parity sheets when replicating a reference), emit Fix Cards, and update `scene_spec.json` until all 3 passes pass.
 - **Checkpointed Renders & Honest Reporting**: For long jobs, save frame/stage state to disk so sessions can resume without restarting from zero. Always distinguish **stills checked** vs **full video verified**; never claim duration/format passed without `ffprobe` output on the exported file.
 
+### Explainer & Transformation Arcs (Zero-Slop Retention)
+- **Failure → Fix (`Name-After-Pain`):** Start with the simplest naive build carrying visible stakes (e.g., payload that tips/spills), break it physically on camera, swap one part at a time, overlay simple geometric proof lines, flip color state when solved (black/red scrub → clean blue arc), and **name every technical term only after** the viewer watches the problem that demands it (callback ending with stakes intact).
+- **Split-Wipe Upgrade Ladder (`0/N → N/N`):** Lock camera identically across a vertical split-wipe comparing flat primitive geometry (`0` passes) against the finished procedural world (`12` passes), with one minimal top-left counter pill (`PASS 04 / 12 · <Term>`) showing one visible change per beat.
+
 ---
 
 ## Top Pitfalls
