@@ -1,0 +1,4 @@
+interface:
+  display_name: "DIRECTOR"
+  short_description: "Plan shots, camera motion, and edit timing."
+  brand_color: "#E84B36"
